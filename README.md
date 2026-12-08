@@ -57,85 +57,89 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 4. Connect the load and vary the load resistance RL in steps; note the output voltage Vo for each value and tabulate the readings.
 5. Plot a graph of load resistance RL (x-axis) versus output voltage Vo (y-axis).
 
-## CIRCUIT DIAGRAM
 
-### A. Line regulation
 
-*[ Insert the line regulation circuit diagram here ]*
+## CIRCUIT DIAGRAMS
 
-**Figure 1:** Zener voltage regulator – line regulation
+Line regulation
 
-### B. Load regulation
+<img width="1600" height="786" alt="image" src="https://github.com/user-attachments/assets/e65dd8b5-5256-443a-8575-d63fafc975c7" />
 
-*[ Insert the load regulation circuit diagram here ]*
 
-**Figure 2:** Zener voltage regulator – load regulation
+Load  regulation
 
-## SIMULATION USING PROTEUS
+<img width="1600" height="859" alt="image" src="https://github.com/user-attachments/assets/c6891b1d-2e26-42b5-ba95-e89246895fa9" />
 
-Build the Zener regulator circuit in Proteus using the 1N4735A, the series resistor and the load. Vary the input voltage (line regulation) and the load resistance (load regulation), and paste screenshots showing the meter readings.
 
-### A. Line regulation – simulation
 
-*[ Paste the Proteus line regulation simulation screenshot here ]*
+### LINE REGULATION CIRCUIT
 
-**Figure 3:** Proteus simulation – line regulation
+<img width="1130" height="720" alt="Line_Reg_Circuit" src="https://github.com/user-attachments/assets/6226cb77-cded-4633-af72-35590e86ec09" />
 
-### B. Load regulation – simulation
+### LOAD REGULATION CIRCUIT
 
-*[ Paste the Proteus load regulation simulation screenshot here ]*
+<img width="1090" height="724" alt="Load_Reg_Circuit" src="https://github.com/user-attachments/assets/a4e451ac-5aef-4282-a17a-471cae04ef68" />
 
-**Figure 4:** Proteus simulation – load regulation
 
 ## TABULATION
 
-### A. Line regulation (RL = ________ Ω, constant)
+### 1. LINE REGULATION (RL = 2000 Ω, constant)
 
-| S. No. | Input voltage Vin (V) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| S.No | Input Voltage (V) | Output Voltage (V) |
+|---|---:|---:|
+| 1 | 30 | 10.10 |
+| 2 | 40 | 10.12 |
+| 3 | 50 | 10.14 |
+| 4 | 60 | 10.16 |
+| 5 | 70 | 10.18 |
+| 6 | 80 | 10.20 |
+| 7 | 90 | 10.22 |
+| 8 | 100 | 10.24 |
+| 9 | 110 | 10.26 |
+| 10 | 120 | 10.28 |
 
-### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
+### 2. LOAD REGULATION (Vin = 30 V, constant)
 
-| S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| S.No | Load Resistance (Ω) | Output Voltage (V) |
+|---|---:|---:|
+| 1 | 100 | 9.80 |
+| 2 | 200 | 9.85 |
+| 3 | 300 | 9.89 |
+| 4 | 400 | 9.92 |
+| 5 | 500 | 9.95 |
+| 6 | 600 | 9.98 |
+| 7 | 700 | 10.00 |
+| 8 | 800 | 10.03 |
+| 9 | 900 | 10.05 |
+| 10 | 1000 | 10.08 |
 
 ## FORMULAE
 
-- **% Line regulation = (ΔVo / ΔVin) × 100**
-- **% Load regulation = (VNL − VFL) / VFL × 100**
-- **Series resistance Rs = (Vin − Vz) / (Iz + IL)**
+### LINE REGULATION
 
-ΔVo – change in output voltage; ΔVin – change in input voltage; VNL – no-load output voltage; VFL – full-load output voltage; Vz – Zener voltage; Iz – Zener current; IL – load current.
+% Line Regulation = Change in Output Voltage / Change in Input Voltage
 
-## MODEL GRAPH
+% Line regulation = (ΔVo / ΔVin) × 100
 
-### A. Line regulation (Vin vs Vo)
+### LOAD REGULATION
 
-*[ Paste / draw the line regulation graph here ]*
+% Load Regulation = (No-load Voltage - Full-load Voltage) / Full-load Voltage) × 100
 
-**Figure 5:** Line regulation characteristics
+% Load regulation = (VNL − VFL) / VFL × 100
 
-### B. Load regulation (RL vs Vo)
+## SERIES RESISTANCE
 
-*[ Paste / draw the load regulation graph here ]*
+Series resistance, Rs = (Vin − Vz) / (Iz + IL)
 
-**Figure 6:** Load regulation characteristics
+## MODEL GRAPHS
+
+### LINE REGULATION GRAPH (Vin vs Vo)
+
+<img width="1600" height="1000" alt="line_regulation_graph" src="https://github.com/user-attachments/assets/17dc8555-b812-4d98-ab91-bcde273c26d6" />
+
+### LOAD REGULATION GRAPH (RL vs Vo)
+
+<img width="1600" height="1000" alt="load_regulation_graph" src="https://github.com/user-attachments/assets/9d741239-4ea9-4bea-8c89-a9884d2f8995" />
 
 ## RESULT
 
